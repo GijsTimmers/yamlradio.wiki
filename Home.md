@@ -1,1 +1,1 @@
-Welcome to the yamlradio wiki!
+Welcome to the yamlradio wiki! Please click on one of the links in the menu.
