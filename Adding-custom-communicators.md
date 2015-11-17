@@ -1,5 +1,3 @@
-## Adding custom communicators
-
 If you think the display of ICY information can be improved, you can write
 custom communicators for your channel in the directory `communicators/`. 
 Make sure the file name is the same as the channel's abbreviation, ending with
