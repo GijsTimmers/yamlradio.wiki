@@ -1,5 +1,3 @@
-### Installing via `git`
-
 First, install the dependencies:
 
 - `git`
