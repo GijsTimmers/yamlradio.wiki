@@ -1,8 +1,8 @@
 `yamlradio` is made so that channels can be autocompleted in `zsh`. This feature
 may come in handy:
 
-    $ rd st      ## Now press the TAB key
-    $ rd stubru  ## Result
+    $ yamlradio st      ## Now press the TAB key
+    $ yamlradio stubru  ## Result
     
 For this to work, execute the following commands
 
@@ -20,7 +20,7 @@ Now, add the following lines at the end of your `~/.zshrc`:
     source ~/.bash_completion.d/python-argcomplete.sh
 
     ## now name the to be completed scripts
-    eval "$(register-python-argcomplete `which rd`)"
+    eval "$(register-python-argcomplete `which yamlradio`)"
 
 Then, source the configuration to apply it:
 
